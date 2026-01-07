@@ -1,0 +1,5 @@
+{
+  "name": "AutoDrive RL Simulator",
+  "description": "A high-fidelity reinforcement learning environment where an AI agent learns to navigate obstacles and collect rewards using a neural network and ray-casting sensors.",
+  "requestFramePermissions": []
+}
